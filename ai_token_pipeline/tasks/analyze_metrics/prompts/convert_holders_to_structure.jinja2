@@ -1,0 +1,61 @@
+# Convert Holder Analysis Search Results to Structured Data
+
+Extract structured holder and distribution data from the search results below.
+
+## Search Results
+
+{{ search_results }}
+
+## Required Structure
+
+Extract the following holder analysis information:
+
+### Holder Statistics
+- **total_holders**: Total number of token holders (integer)
+- **holder_growth_30d**: 30-day holder growth percentage (number or null)
+- **holder_growth_90d**: 90-day holder growth percentage (number or null)
+- **holder_growth_1y**: 1-year holder growth percentage (number or null)
+
+### Top Holders
+List of top token holders. For each holder include:
+- **address**: Wallet/contract address (string)
+- **name**: Known entity name if identified (string or null)
+- **type**: Type of holder (e.g., "Individual", "Exchange", "Protocol", "Team") (string)
+- **balance**: Token balance (number)
+- **percentage**: Percentage of total supply (number)
+- **first_transaction_date**: When they first acquired tokens (string or null)
+
+### Distribution Metrics
+- **gini_coefficient**: Wealth distribution coefficient 0-1 (number or null)
+- **top_10_concentration**: % held by top 10 holders (number)
+- **top_50_concentration**: % held by top 50 holders (number or null)
+- **top_100_concentration**: % held by top 100 holders (number or null)
+
+### Holder Categories
+- **exchange_holdings_percentage**: % held by exchanges (number or null)
+- **smart_contract_holdings_percentage**: % held by contracts (number or null)
+- **individual_holdings_percentage**: % held by individuals (number or null)
+- **team_holdings_percentage**: % held by team/founders (number or null)
+
+### Activity Metrics
+- **active_holders_24h**: Holders active in last 24h (integer or null)
+- **active_holders_7d**: Holders active in last 7 days (integer or null)
+- **active_holders_30d**: Holders active in last 30 days (integer or null)
+- **dormant_holders_percentage**: % of dormant holders (number or null)
+
+### Whale Activity
+- **whale_transactions_24h**: Number of whale transactions (integer or null)
+- **whale_accumulation_trend**: Trend description (string or null)
+- **major_movements**: List of major holder movements (list of strings or null)
+
+## Instructions
+
+1. Extract ONLY verifiable holder data from the search results
+2. Use null for unavailable values
+3. Include exact addresses when available
+4. Express percentages as decimals (e.g., 15.5% → 15.5)
+5. Use ISO date format for dates (YYYY-MM-DD)
+6. Classify holder types based on clear evidence only
+7. Do not estimate concentration metrics without data
+
+Provide the extracted data matching the HolderAnalysis structure exactly.

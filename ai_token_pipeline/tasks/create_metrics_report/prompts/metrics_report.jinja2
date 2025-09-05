@@ -1,0 +1,152 @@
+# Generate Comprehensive Market Metrics Report
+
+Create a detailed 10-15 page market metrics analysis report for **{{ token_info.name }} ({{ token_info.symbol }})**.
+
+## Available Data
+
+### Token Information
+- Name: {{ token_info.name }}
+- Symbol: {{ token_info.symbol }}
+- Blockchain: {{ token_info.blockchain }}
+- Type: {{ token_info.token_type }}
+
+### Market Data
+- Market Cap: ${{ "{:,.0f}".format(market_data.market_cap) }}
+- Current Price: ${{ "{:.6f}".format(market_data.current_price) }}
+- 24h Volume: ${{ "{:,.0f}".format(market_data.volume_24h) }}
+- 24h Change: {{ "{:+.2f}".format(market_data.price_change_24h) }}%
+- 7d Change: {{ "{:+.2f}".format(market_data.price_change_7d) }}%
+- 30d Change: {{ "{:+.2f}".format(market_data.price_change_30d) }}%
+- ATH: ${{ "{:.6f}".format(market_data.all_time_high) }}
+- ATL: ${{ "{:.6f}".format(market_data.all_time_low) }}
+
+### Holder Analysis
+- Total Holders: {{ "{:,}".format(holder_analysis.total_holders) }}
+- Top 10 Hold: {{ "{:.1f}".format(holder_analysis.top_10_percentage) }}%
+- Top 100 Hold: {{ "{:.1f}".format(holder_analysis.top_100_percentage) }}%
+- Distribution Score: {{ "{:.1f}".format(holder_analysis.distribution_score) }}/100
+
+### Liquidity Metrics
+- Total TVL: ${{ "{:,.0f}".format(liquidity_metrics.total_value_locked) }}
+- Liquidity Score: {{ "{:.1f}".format(liquidity_metrics.liquidity_score) }}/100
+- Market Depth (2%): ${{ "{:,.0f}".format(liquidity_metrics.market_depth_2_percent) }}
+- CEX Listings: {{ liquidity_metrics.cex_listings | length }}
+- DEX Listings: {{ liquidity_metrics.dex_listings | length }}
+
+### Trading Venues
+- Total Exchanges: {{ trading_venues.exchanges | length }}
+- Trading Pairs: {{ trading_venues.trading_pairs | dictsort | length }} total
+- Geographic Distribution Available
+
+### Price History
+- Data Points: {{ price_history.price_data_points | length }}
+- Support Levels: {{ price_history.support_levels }}
+- Resistance Levels: {{ price_history.resistance_levels }}
+- Major Events: {{ price_history.major_price_events | length }}
+
+### Analysis Metadata
+- Timestamp: {{ timestamp }}
+- Data Quality Score: {{ "{:.1f}".format(data_quality_score) }}/100
+
+## Report Requirements
+
+Write a comprehensive **10-15 page report** (3000-4500 words) that includes:
+
+## Executive Summary (1 page)
+- Current market position overview
+- Key metrics highlights
+- Market health assessment
+- Investment grade rating (A+ to F)
+
+## Market Capitalization Analysis (2 pages)
+- Current valuation analysis
+- Market cap vs. fully diluted valuation
+- Comparison to sector averages
+- Historical market cap evolution
+- Market dominance and ranking analysis
+
+## Price Performance Analysis (2 pages)
+- Historical price movements
+- Technical analysis with moving averages
+- Support and resistance levels
+- Volatility patterns
+- Correlation with major cryptocurrencies
+- Risk-adjusted returns
+
+## Holder Distribution Analysis (2 pages)
+- Holder concentration metrics
+- Whale behavior patterns
+- Institutional vs. retail distribution
+- Exchange holdings impact
+- Decentralization assessment
+- Holder growth trends
+
+## Liquidity and Trading Analysis (2-3 pages)
+- TVL analysis across protocols
+- Liquidity pool performance
+- Exchange coverage assessment
+- Trading pair analysis
+- Market depth evaluation
+- Bid-ask spread analysis
+- Cross-chain liquidity
+
+## Trading Venue Deep Dive (2 pages)
+- CEX vs. DEX volume distribution
+- Geographic trading patterns
+- Primary trading pairs performance
+- Exchange listing strategy analysis
+- Derivative markets overview
+
+## Market Risk Assessment (1-2 pages)
+- Liquidity risks
+- Concentration risks
+- Volatility risks
+- Market manipulation potential
+- Black swan event preparedness
+
+## Comparative Market Position (1 page)
+- Peer comparison
+- Sector positioning
+- Competitive advantages
+- Market share analysis
+
+## Key Insights and Trends (1 page)
+- Emerging patterns
+- Notable anomalies
+- Growth trajectories
+- Warning signals
+
+## Investment Considerations (1 page)
+- Strengths and opportunities
+- Weaknesses and threats
+- Entry/exit points
+- Risk-reward profile
+
+## Writing Style Requirements
+
+- **Professional and analytical** tone
+- **Data-driven** insights with specific numbers
+- **Clear section headers** using ##
+- **Bullet points** for key metrics
+- **Tables** where appropriate for data presentation
+- **Bold** important numbers and findings
+- **Subsections** using ### for organization
+- Write for **experienced crypto investors**
+- Include **technical analysis terminology**
+- Provide **actionable insights**
+
+## Quality Standards
+
+- Every claim must be supported by data
+- Include specific percentages, dollar amounts, and dates
+- Analyze trends, don't just report numbers
+- Provide context for all metrics
+- Compare to industry benchmarks where relevant
+- Identify both opportunities and risks
+- Use professional financial analysis language
+
+## Length Requirement
+
+This report must be **10-15 pages** (3000-4500 words). Ensure comprehensive coverage of all sections with detailed analysis. Do not summarize or abbreviate - provide full analytical depth.
+
+Remember: This is a professional market analysis report that investors will use for decision-making. Be thorough, accurate, and insightful.

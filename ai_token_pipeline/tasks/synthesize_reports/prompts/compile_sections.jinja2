@@ -1,0 +1,78 @@
+# Generate Report Section: {{ section_title }}
+
+You are creating a detailed section for a comprehensive token analysis report.
+
+## Research Data Available
+
+### Initial Research
+{{ initial_research | tojson(indent=2) }}
+
+### History and Community Analysis
+{{ history_community | tojson(indent=2) }}
+
+### Market Metrics
+{{ market_metrics | tojson(indent=2) }}
+
+### Price Predictions
+{{ price_prediction | tojson(indent=2) }}
+
+## Section Requirements
+
+Create the "{{ section_title }}" section that:
+
+{% if section_title == "Token Overview and Fundamentals" %}
+- Provides comprehensive introduction to the token
+- Explains the core value proposition and use cases
+- Details the problem it solves and target market
+- Includes basic technical specifications
+{% elif section_title == "Technical Architecture" %}
+- Analyzes the blockchain technology and consensus mechanism
+- Evaluates smart contract design and security
+- Discusses scalability and performance characteristics
+- Reviews any unique technical innovations
+{% elif section_title == "Tokenomics Deep Dive" %}
+- Analyzes token distribution and vesting schedules
+- Evaluates inflation/deflation mechanisms
+- Discusses utility and governance features
+- Assesses economic sustainability
+{% elif section_title == "Historical Analysis" %}
+- Reviews key milestones and development history
+- Analyzes past performance and growth metrics
+- Discusses major events and their impact
+- Evaluates team execution track record
+{% elif section_title == "Community and Ecosystem" %}
+- Analyzes community size, engagement, and growth
+- Reviews ecosystem partnerships and integrations
+- Evaluates developer activity and adoption
+- Discusses governance participation
+{% elif section_title == "Market Position and Metrics" %}
+- Analyzes current market capitalization and rankings
+- Compares with competitors and sector peers
+- Evaluates trading volumes and liquidity
+- Discusses market share and adoption metrics
+{% elif section_title == "Price Analysis and Predictions" %}
+- Reviews historical price performance
+- Analyzes current technical indicators
+- Presents various price prediction scenarios
+- Discusses factors affecting future price
+{% elif section_title == "Risk Assessment" %}
+- Identifies and analyzes key risk factors
+- Evaluates regulatory and compliance risks
+- Discusses technical and security risks
+- Assesses market and competition risks
+{% elif section_title == "Future Outlook" %}
+- Analyzes upcoming developments and roadmap
+- Evaluates growth potential and opportunities
+- Discusses potential challenges and threats
+- Provides long-term perspective
+{% endif %}
+
+## Output Constraints
+
+- Length: {{ min_words }}-{{ max_words }} words
+- Format: Markdown with clear structure
+- Include specific data points and evidence
+- Balance technical depth with accessibility
+- Use ## for main headings, ### for subheadings
+
+Generate the section content now.

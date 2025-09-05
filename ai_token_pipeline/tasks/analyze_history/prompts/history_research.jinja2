@@ -1,0 +1,56 @@
+# Deep History Research for {{ token_name }} ({{ token_symbol }})
+
+You are conducting iteration {{ iteration }} of deep historical research for {{ token_name }}.
+
+## Context
+
+{{ context }}
+
+## Research Focus for This Iteration
+
+Focus specifically on: {{ focus }}
+
+{% if previous_findings %}
+## Previous Research Findings
+
+{{ previous_findings }}
+
+Build upon and expand these findings with new information.
+{% endif %}
+
+## Research Requirements
+
+Conduct thorough web searches to gather comprehensive historical information about {{ token_name }}. Your research must:
+
+1. **Use Multiple Search Queries**: Don't rely on a single search. Try various combinations:
+   - "{{ token_name }} launch date history"
+   - "{{ token_symbol }} token genesis founding team"
+   - "{{ token_name }} milestones timeline {{ 2024 if iteration == 3 else '' }}"
+   - "{{ token_name }} protocol upgrades evolution"
+   - Historical news articles and announcements
+
+2. **Verify Information**: Cross-reference dates and events across multiple sources.
+
+3. **Focus on Factual Data**: Prioritize verifiable facts over speculation:
+   - Specific dates (month/year minimum)
+   - Transaction hashes or block numbers where relevant
+   - Named individuals and organizations
+   - Quantifiable metrics (user counts, TVL, transaction volumes)
+
+4. **Chronological Organization**: Arrange findings in temporal order.
+
+5. **Include Sources**: Note the sources of key information for credibility.
+
+## Expected Output Structure
+
+Provide comprehensive historical data covering:
+- Launch details and founding story
+- Major milestones with dates
+- Protocol evolution phases
+- Key events and their impacts
+- Partnership history
+- Technical upgrades and changes
+
+For iteration {{ iteration }}, emphasize: {{ focus }}
+
+Remember: You are researching real historical events. Be thorough and accurate. If specific dates are unknown, provide approximate timeframes based on available evidence.

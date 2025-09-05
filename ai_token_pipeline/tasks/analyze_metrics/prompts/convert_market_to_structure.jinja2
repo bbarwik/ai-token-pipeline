@@ -1,0 +1,47 @@
+# Convert Market Cap Search Results to Structured Data
+
+Extract structured market capitalization data from the search results below.
+
+## Search Results
+
+{{ search_results }}
+
+## Required Structure
+
+Extract the following market data information:
+
+### Market Capitalization
+- **market_cap_usd**: Current market cap in USD (number)
+- **market_cap_rank**: Global ranking by market cap (integer or null)
+- **fully_diluted_valuation**: FDV in USD (number or null)
+- **market_cap_to_tvl_ratio**: Market cap / TVL ratio (number or null)
+
+### Trading Metrics
+- **volume_24h_usd**: 24-hour trading volume in USD (number)
+- **volume_to_market_cap_ratio**: Volume/Market cap ratio (number or null)
+- **bid_ask_spread**: Average bid-ask spread percentage (number or null)
+- **market_depth_2_percent**: Depth within 2% of price in USD (number or null)
+
+### Supply Metrics
+- **circulating_supply**: Current circulating supply (number)
+- **total_supply**: Total supply (number or null)
+- **max_supply**: Maximum supply if capped (number or null)
+- **percent_circulating**: Percentage of total supply circulating (number or null)
+
+### Market Dominance
+- **market_dominance_percentage**: Market dominance percentage (number or null)
+- **category**: Token category (e.g., "DeFi", "Layer 1", "Meme") (string or null)
+- **category_rank**: Rank within category (integer or null)
+- **competing_tokens**: List of main competing tokens (list of strings or null)
+
+## Instructions
+
+1. Extract ONLY verifiable market data from the search results
+2. Use null for unavailable values
+3. Convert all values to USD where applicable
+4. Express ratios as decimals (e.g., 0.05 for 5%)
+5. Round market cap and volume to nearest dollar
+6. Include exact supply numbers without scientific notation
+7. Do not estimate or calculate missing values
+
+Provide the extracted data matching the MarketData structure exactly.

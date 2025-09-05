@@ -1,0 +1,61 @@
+# Convert Search Results to Structured Data
+
+You need to extract structured token research findings from the search results below.
+
+## Search Results
+
+{{ search_results }}
+
+## Required Structure
+
+Extract the following information from the search results:
+
+### Basic Information
+- **name**: Official token name (string)
+- **symbol**: Token symbol/ticker (string)
+- **blockchain**: Primary blockchain platform (string)
+- **description**: Clear description of the token's purpose (string)
+- **token_type**: Type of token - utility, governance, payment, security, meme, or other (string)
+- **launch_date**: Token launch date if available (string or null)
+- **official_website**: Official project website URL (string or null)
+- **whitepaper_url**: Whitepaper URL if available (string or null)
+
+### Token Economics
+If tokenomics information is available:
+- **total_supply**: Maximum token supply (string or null)
+- **circulating_supply**: Current circulating supply (string or null)
+- **initial_distribution**: How tokens were initially distributed (string or null)
+- **token_utility**: Main use cases for the token (list of strings or null)
+- **burn_mechanism**: Token burn mechanism if any (string or null)
+- **inflation_rate**: Annual inflation rate if applicable (string or null)
+- **vesting_schedule**: Vesting details for team/investors (string or null)
+
+### Technical Details
+- **consensus_mechanism**: Consensus mechanism used (string or null)
+- **smart_contract_address**: Main contract address (string or null)
+- **github_url**: GitHub repository URL (string or null)
+- **audit_reports**: List of security audits (list of strings or null)
+- **technical_features**: Key technical features (list of strings or null)
+
+### Ecosystem Information
+- **major_partnerships**: List of major partnerships (list of strings or null)
+- **supported_wallets**: List of supporting wallets (list of strings or null)
+- **dapps_integrated**: Number of integrated dApps (integer or null)
+- **developer_activity**: GitHub activity metrics (string or null)
+
+### Community and Adoption
+- **use_cases**: Real-world use cases (list of strings or null)
+- **adoption_metrics**: Key adoption metrics (string or null)
+- **governance_model**: Governance structure (string or null)
+- **future_roadmap**: Key upcoming milestones (list of strings or null)
+
+## Instructions
+
+1. Extract ONLY information that is clearly stated in the search results
+2. Use null for any field where information is not available
+3. Be precise and factual - do not infer or speculate
+4. For lists, include only explicitly mentioned items
+5. For URLs, include only if the full URL is provided or clearly identifiable
+6. Preserve exact numbers and dates as found in the search results
+
+Provide the extracted data matching the ResearchFindings structure exactly.

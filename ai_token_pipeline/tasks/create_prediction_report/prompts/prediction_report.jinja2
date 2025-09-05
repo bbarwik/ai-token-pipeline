@@ -1,0 +1,77 @@
+# Price Prediction Report Generation
+
+Generate a comprehensive 5-page price prediction report for {{ token_name }} ({{ token_symbol }}).
+
+## Full Analysis Data
+{{ analysis | tojson(indent=2) }}
+
+## Key Information
+- Token: {{ token_name }} ({{ token_symbol }})
+- Current Price: ${{ current_price }}
+- Market Cap: ${{ market_cap | round | int }}
+- Investment Recommendation: {{ consensus.recommendation }}
+- Overall Trend: {{ consensus.overall_trend }}
+
+# Requirements
+
+Create a professional, comprehensive price prediction report (approximately 2500 words, 5 pages) with the following structure:
+
+## 1. Executive Summary (0.5 pages)
+- Current market position and price
+- Key prediction highlights for each timeframe
+- Overall investment recommendation with brief rationale
+- Major risks and opportunities summary
+
+## 2. Price Predictions Overview (1 page)
+- Detailed prediction table with all timeframes and scenarios
+- Visual representation of price targets (describe chart structure)
+- Confidence levels and probability weightings
+- Comparison of predictions across methods
+
+## 3. Technical Analysis Insights (0.75 pages)
+- Key technical patterns and levels
+- Support and resistance zones
+- Momentum and trend indicators
+- Technical risks and opportunities
+
+## 4. Fundamental Analysis Insights (0.75 pages)
+- Valuation assessment
+- Tokenomics impact on price
+- Growth drivers and catalysts
+- Competitive positioning effects
+
+## 5. Sentiment Analysis Insights (0.75 pages)
+- Community and market sentiment
+- Social momentum indicators
+- News and narrative analysis
+- Sentiment-based risks and catalysts
+
+## 6. Investment Strategy (0.75 pages)
+- Detailed investment recommendation
+- Entry and exit strategies
+- Risk management approach
+- Position sizing suggestions
+- Time horizon considerations
+
+## 7. Risk Assessment (0.5 pages)
+- Major risk factors
+- Scenario analysis
+- Black swan considerations
+- Risk mitigation strategies
+
+## Formatting Requirements:
+- Use clear markdown headers (##, ###)
+- Include data tables where appropriate
+- Describe chart structures for visualization
+- Use bullet points for clarity
+- Bold key numbers and recommendations
+- Include clear section breaks
+
+## Tone and Style:
+- Professional and analytical
+- Data-driven and objective
+- Clear and accessible to investors
+- Confident but acknowledging uncertainty
+- Action-oriented recommendations
+
+Focus on providing actionable insights that investors can use to make informed decisions. Balance technical detail with readability.

@@ -1,0 +1,77 @@
+# Final Research Synthesis - Iteration {{ iteration }}
+
+You are completing the final iteration of comprehensive token research, focusing on ecosystem and adoption.
+
+## Token Being Researched
+
+{{ previous_findings.basic_info.name }} ({{ previous_findings.basic_info.symbol }})
+
+## Research Focus for Final Iteration
+
+Your focus: **{{ search_focus }}**
+
+## Comprehensive Findings So Far
+
+{% if previous_findings %}
+### Token Profile
+- **Name**: {{ previous_findings.basic_info.name }}
+- **Symbol**: {{ previous_findings.basic_info.symbol }}
+- **Blockchain**: {{ previous_findings.basic_info.blockchain }}
+- **Type**: {{ previous_findings.basic_info.token_type }}
+- **Supply**: {{ previous_findings.basic_info.total_supply }}
+
+### Technical Features Identified
+{% for feature in previous_findings.technical_features %}
+- {{ feature }}
+{% endfor %}
+
+### Current Use Cases
+{% for use_case in previous_findings.use_cases %}
+- {{ use_case }}
+{% endfor %}
+
+### Identified Risks
+{% for risk in previous_findings.risks %}
+- {{ risk }}
+{% endfor %}
+{% endif %}
+
+## Requirements for Final Synthesis
+
+Complete the research by investigating:
+
+1. **Ecosystem & Partnerships**:
+   - Major partnerships and integrations
+   - Ecosystem projects and dApps
+   - Enterprise adoption
+   - Strategic alliances
+
+2. **Community & Development**:
+   - Community size and engagement metrics
+   - Developer activity and contributions
+   - GitHub activity and code commits
+   - Community governance participation
+
+3. **Market Position & Adoption**:
+   - Real-world use cases and adoption
+   - Market position vs competitors
+   - Growth metrics and trends
+   - Future roadmap and planned developments
+
+4. **Regulatory & Compliance**:
+   - Regulatory status in major jurisdictions
+   - Compliance measures
+   - Legal considerations
+
+## Output Requirements
+
+Provide a complete, synthesized research output that:
+- Incorporates all previous findings
+- Adds ecosystem and adoption insights
+- Provides comprehensive community metrics
+- Includes development activity data
+- Assesses real-world adoption and usage
+- Evaluates future potential and roadmap
+- Maintains accuracy with latest available data
+
+This is the final research iteration - ensure all aspects are thoroughly covered.

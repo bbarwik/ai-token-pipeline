@@ -1,0 +1,72 @@
+{
+  "basic_info": {
+    "name": "RedStone",
+    "symbol": "RED",
+    "contract_address": null,
+    "blockchain": "Ethereum",
+    "token_type": "Utility",
+    "total_supply": 1000000000.0,
+    "circulating_supply": 280000000.0,
+    "description": "RedStone (RED) is a utility token operating on the Ethereum blockchain, designed to enhance the security and functionality of the RedStone oracle network.",
+    "launch_date": null,
+    "website": "https://blog.redstone.finance",
+    "whitepaper_url": null
+  },
+  "economics": {
+    "distribution": {},
+    "vesting_schedule": [],
+    "burn_mechanism": null,
+    "inflation_rate": null,
+    "staking_rewards": null,
+    "utility": [
+      "Enhancing the security and functionality of the RedStone oracle network",
+      "Securing and decentralizing the RedStone oracle network"
+    ],
+    "governance_rights": null,
+    "fee_structure": null
+  },
+  "use_cases": [
+    "Facilitating the integration of institutional Real-World Assets (RWAs) into DeFi",
+    "Providing real-time Net Asset Value (NAV) oracles for major asset managers",
+    "Supporting RWAs through strategic partnerships",
+    "Unlocking traditional finance markets for DeFi",
+    "Enhancing oracle services with features like liquidation-aware oracles and ultra-low latency feeds to support high-frequency DeFi trading"
+  ],
+  "competitive_advantages": [
+    "Innovative architecture (RedStone Atom and RedStone Bolt) offering low-latency, cost-efficient data feeds",
+    "Distinguished from competitors like Chainlink and Pyth Network by its architecture"
+  ],
+  "risks": [],
+  "opportunities": [
+    "Further expand support for RWAs through strategic partnerships",
+    "Unlock trillions of dollars from traditional finance markets into DeFi ecosystems",
+    "Enhance oracle services with features like liquidation-aware oracles and ultra-low latency feeds to support high-frequency DeFi trading"
+  ],
+  "ecosystem_partners": [
+    "Morpho",
+    "Pendle",
+    "Spark",
+    "Moonwell",
+    "Venus",
+    "Securitize",
+    "Apollo",
+    "BlackRock",
+    "VanEck",
+    "Kaiko",
+    "Keyrock",
+    "P2P",
+    "Auros"
+  ],
+  "technical_features": [
+    "Modular architecture",
+    "RedStone Atom",
+    "RedStone Bolt",
+    "Low-latency data feeds",
+    "Cost-efficient data feeds",
+    "Integration with EigenLayer's Actively Validated Service (AVS)"
+  ],
+  "regulatory_status": "Partnership with Securitize ensures compliance with regulatory standards; adheres to industry best practices for data security and transparency, positioning itself as a reliable and compliant oracle provider.",
+  "audit_status": null,
+  "community_metrics": {},
+  "development_activity": "Robust development activity, with modular architecture enabling rapid deployment across new blockchains and continuous updates to its oracle services."
+}

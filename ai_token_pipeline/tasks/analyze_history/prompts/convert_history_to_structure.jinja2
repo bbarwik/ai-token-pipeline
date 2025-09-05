@@ -1,0 +1,67 @@
+# Convert History Search Results to Structured Data
+
+Extract structured token history information from the search results below.
+
+## Search Results
+
+{{ search_results }}
+
+## Required Structure
+
+Extract the following historical information:
+
+### Launch Information
+- **launch_date**: Token launch date (string)
+- **launch_method**: How the token was launched (e.g., "ICO", "Fair launch", "Airdrop") (string or null)
+- **initial_price**: Initial token price in USD (number or null)
+- **initial_market_cap**: Initial market cap in USD (number or null)
+- **founding_team**: List of founding team members (list of strings or null)
+- **initial_investors**: List of initial investors/VCs (list of strings or null)
+
+### Major Milestones
+List of major milestone events. For each milestone include:
+- **date**: Date of the milestone (string)
+- **event**: Description of the milestone
+- **impact**: Impact or significance of the event (string or null)
+
+### Protocol Upgrades
+List of protocol or technical upgrades. For each upgrade include:
+- **date**: Date of the upgrade (string)
+- **version**: Version number or name (string or null)
+- **description**: What was changed or upgraded
+- **impact**: Impact on the protocol or users (string or null)
+
+### Partnerships History
+List of major partnerships. For each partnership include:
+- **date**: Date announced or established (string)
+- **partner**: Name of the partner organization
+- **type**: Type of partnership (e.g., "Technical", "Strategic", "Integration")
+- **description**: Details about the partnership (string or null)
+
+### Evolution Phases
+List of major evolution phases. For each phase include:
+- **period**: Time period (e.g., "2020-2021") (string)
+- **name**: Name or description of the phase (string)
+- **key_developments**: List of key developments (list of strings)
+- **challenges**: Challenges faced during this phase (string or null)
+
+### Regulatory Events
+List of regulatory events or compliance milestones (list of strings or null)
+
+### Security Incidents
+List of security incidents or hacks (list of strings or null)
+
+### Community Milestones
+List of community growth milestones (list of strings or null)
+
+## Instructions
+
+1. Extract ONLY factual historical information from the search results
+2. Use null for any unavailable information
+3. Include specific dates whenever available (ISO format preferred)
+4. Focus on verifiable events and milestones
+5. Preserve chronological order within each section
+6. Do not speculate or infer events not explicitly stated
+7. Include impact descriptions only if clearly stated in results
+
+Provide the extracted data matching the TokenHistory structure exactly.

@@ -1,0 +1,66 @@
+# Refined Token Research - Iteration {{ iteration }}
+
+You are continuing your comprehensive research on a token, building upon previous findings.
+
+## Token Being Researched
+
+Based on previous research:
+- Name: {{ previous_findings.basic_info.name }}
+- Symbol: {{ previous_findings.basic_info.symbol }}
+- Blockchain: {{ previous_findings.basic_info.blockchain }}
+
+## Research Focus for This Iteration
+
+Your specific focus area: **{{ search_focus }}**
+
+## Previous Findings Summary
+
+{% if previous_findings %}
+### Basic Information Gathered
+- Token Type: {{ previous_findings.basic_info.token_type }}
+- Total Supply: {{ previous_findings.basic_info.total_supply }}
+- Website: {{ previous_findings.basic_info.website }}
+
+### Economics Data
+{% for key, value in previous_findings.economics.distribution.items() %}
+- {{ key }}: {{ value }}%
+{% endfor %}
+
+### Already Identified
+- Use Cases: {{ previous_findings.use_cases | length }} identified
+- Risks: {{ previous_findings.risks | length }} identified
+- Opportunities: {{ previous_findings.opportunities | length }} identified
+{% endif %}
+
+## Requirements for This Iteration
+
+Build upon the existing research by focusing on:
+
+1. **Technical Deep Dive**:
+   - Smart contract architecture
+   - Consensus mechanism details
+   - Security features and audits
+   - Technical innovations
+   - Scalability solutions
+
+2. **Security Analysis**:
+   - Audit reports and findings
+   - Known vulnerabilities or past incidents
+   - Security measures and safeguards
+   - Code quality metrics
+
+3. **Technical Comparisons**:
+   - How it compares to similar tokens technically
+   - Unique technical features
+   - Performance metrics
+
+## Output Requirements
+
+Enhance and expand the existing research with:
+- New technical details not covered in previous iteration
+- Specific technical metrics and specifications
+- Security audit results and assessments
+- Updated and verified information
+- Clear technical advantages and limitations
+
+Maintain all previous findings while adding new technical depth.

@@ -1,0 +1,69 @@
+# Convert Future Plans Search Results to Structured Data
+
+Extract structured future plans and roadmap information from the search results below.
+
+## Search Results
+
+{{ search_results }}
+
+## Required Structure
+
+Extract the following future plans information:
+
+### Roadmap Timeline
+List of roadmap milestones. For each milestone include:
+- **quarter**: Quarter and year (e.g., "Q1 2025") (string)
+- **milestone**: Name or title of the milestone (string)
+- **description**: Detailed description of what will be delivered (string)
+- **status**: Current status (e.g., "Planned", "In Progress", "Delayed") (string or null)
+
+### Technical Development
+- **upcoming_upgrades**: List of planned technical upgrades (list of strings)
+- **scaling_solutions**: Planned scaling improvements (string or null)
+- **new_features**: List of new features in development (list of strings)
+- **integration_plans**: Planned integrations with other protocols (list of strings or null)
+
+### Ecosystem Expansion
+- **new_partnerships**: List of planned/potential partnerships (list of strings or null)
+- **target_markets**: Markets or regions for expansion (list of strings or null)
+- **use_case_expansion**: New use cases being developed (list of strings or null)
+- **developer_initiatives**: Developer ecosystem initiatives (list of strings or null)
+
+### Token Economics Updates
+- **planned_tokenomics_changes**: Any planned changes to tokenomics (string or null)
+- **utility_enhancements**: Plans to enhance token utility (list of strings or null)
+- **burn_or_buyback_plans**: Token burn or buyback plans (string or null)
+- **staking_updates**: Planned staking mechanism updates (string or null)
+
+### Regulatory Compliance
+- **compliance_initiatives**: Regulatory compliance plans (list of strings or null)
+- **licensing_plans**: Plans for licenses or registrations (list of strings or null)
+- **regulatory_strategy**: Overall regulatory strategy (string or null)
+
+### Marketing and Adoption
+- **marketing_campaigns**: Planned marketing initiatives (list of strings or null)
+- **community_growth_targets**: Community growth goals (string or null)
+- **adoption_strategy**: Strategy for increasing adoption (string or null)
+- **brand_initiatives**: Branding or rebranding plans (string or null)
+
+### Risk Factors
+- **identified_risks**: Key risks to roadmap execution (list of strings or null)
+- **mitigation_strategies**: Risk mitigation plans (list of strings or null)
+- **dependencies**: External dependencies for roadmap (list of strings or null)
+
+### Long-term Vision
+- **vision_statement**: Long-term vision for the project (string or null)
+- **five_year_goals**: 5-year strategic goals (list of strings or null)
+- **success_metrics**: How success will be measured (list of strings or null)
+
+## Instructions
+
+1. Extract ONLY explicitly stated future plans from the search results
+2. Use null for unavailable information
+3. Include specific timelines when mentioned
+4. Focus on official roadmap items and announcements
+5. Distinguish between confirmed plans and speculation
+6. Preserve the priority or order if indicated
+7. Do not infer or add plans not clearly stated
+
+Provide the extracted data matching the FuturePlans structure exactly.

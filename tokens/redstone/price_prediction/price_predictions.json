@@ -1,0 +1,593 @@
+{
+  "token_name": "Unknown",
+  "token_symbol": "Unknown",
+  "analysis_date": "2025-09-05",
+  "current_price": 0.0,
+  "market_cap": 0.0,
+  "volume_24h": 0.0,
+  "technical_analysis": {
+    "method": "technical",
+    "methodology_description": "Multi-timeframe technical analysis anchored to the latest ATH/ATL swing. Key elements: (1) market structure (higher highs/lows, break of structure above 61.8% retracement), (2) Fibonacci retracements (0.398/0.500/0.5827/0.6653/0.7828/0.8527) and extensions (1.12/1.22/1.36/1.63), (3) support/resistance mapping including psychological levels (0.70/0.75/0.80/1.00), (4) breakout/pattern scenarios (bull flag/pennant, ascending triangle) with measured moves, (5) volume confirmation via the observed turnover spike (~3.85x market cap) and provisional anchored-VWAP/high-volume node near 0.655\u20130.675, (6) volatility and risk/reward mapping using key invalidation levels (0.665/0.583/0.500).",
+    "predictions": [
+      {
+        "timeframe": "1_month",
+        "current_price": 0.671193,
+        "bearish_target": {
+          "price": 0.583,
+          "percentage_change": -13.14,
+          "reasoning": "Failure to hold the 61.8% retracement pivot at 0.665 on daily closes triggers a market-structure fade into the 50% retracement (~0.5827). Elevated volatility and possible post-spike distribution increase risk of a quick mean reversion to 0.58\u20130.585."
+        },
+        "base_target": {
+          "price": 0.783,
+          "percentage_change": 16.66,
+          "reasoning": "Acceptance above 0.665 with consolidation/flagging leads to a test of the 78.6% retracement at 0.783. This aligns with a continuation setup (flag/ascending triangle) after the high-volume breakout, without yet clearing the next resistance band."
+        },
+        "bullish_target": {
+          "price": 0.9325,
+          "percentage_change": 38.91,
+          "reasoning": "Sustained closes above 0.783 then 0.853 (88.6% fib) unlock an ATH retest at 0.9325. Measured-move from the breakout flagpole (~0.268) also projects near the prior ATH."
+        },
+        "confidence": 0.55,
+        "key_factors": [
+          "Daily closes relative to 0.665 (61.8% fib) pivot",
+          "Break/rejection at 0.783 and 0.853",
+          "Volume follow-through (OBV/CVD making higher highs)",
+          "Volatility persistence after +66.5% day",
+          "Provisional HVN/anchored VWAP support near 0.655\u20130.675"
+        ]
+      },
+      {
+        "timeframe": "3_months",
+        "current_price": 0.671193,
+        "bearish_target": {
+          "price": 0.5,
+          "percentage_change": -25.51,
+          "reasoning": "Break and sustained closes below 0.665 and then 0.583 revert price into the 38.2% retracement/psych 0.50 zone, consistent with a failed breakout and deeper mean reversion into prior acceptance."
+        },
+        "base_target": {
+          "price": 0.853,
+          "percentage_change": 27.08,
+          "reasoning": "Constructive basing above 0.665 and a successful breakout over 0.783 targets the 88.6% retracement (0.853), where consolidation is likely before any decisive ATH attempt."
+        },
+        "bullish_target": {
+          "price": 1.12,
+          "percentage_change": 66.85,
+          "reasoning": "Weekly close above the ATH (0.9325) and hold turns primary trend decisively up, opening the 1.272 Fibonacci extension cluster around 1.12 as a medium-term objective."
+        },
+        "confidence": 0.45,
+        "key_factors": [
+          "Weekly closes above 0.783/0.853",
+          "Ability to convert 0.665 and then 0.783 into support",
+          "Momentum/pattern resolution (flag/ascending triangle)",
+          "Volume sustainability across top venues",
+          "Drawdown containment above 0.583 on pullbacks"
+        ]
+      },
+      {
+        "timeframe": "6_months",
+        "current_price": 0.671193,
+        "bearish_target": {
+          "price": 0.398,
+          "percentage_change": -40.69,
+          "reasoning": "Loss of 0.665 and 0.583 followed by sustained weakness transitions the structure back toward the 23.6% retracement (~0.398), consistent with a full unwind of the recovery leg."
+        },
+        "base_target": {
+          "price": 0.95,
+          "percentage_change": 41.54,
+          "reasoning": "Break and hold above ATH with periodic consolidations; price oscillates modestly above prior highs (0.93\u20131.00 range), using 0.853/0.9325 as support during trend maintenance."
+        },
+        "bullish_target": {
+          "price": 1.36,
+          "percentage_change": 102.63,
+          "reasoning": "Extended uptrend with higher highs/lows on weekly structure targets the 1.618 extension (~1.36) after clearing 1.12 and 1.22, consistent with strong momentum continuation."
+        },
+        "confidence": 0.4,
+        "key_factors": [
+          "Sustained weekly higher-high/higher-low structure",
+          "Rotation of 0.853 and 0.9325 from resistance to support",
+          "Follow-through to 1.12 and 1.22 extensions",
+          "Volatility normalization vs. trend persistence",
+          "Reaction to major pullbacks toward 0.665/0.583"
+        ]
+      },
+      {
+        "timeframe": "1_year",
+        "current_price": 0.671193,
+        "bearish_target": {
+          "price": 0.2329,
+          "percentage_change": -65.29,
+          "reasoning": "A full structural failure with persistent lower highs/lows and heavy distribution risks a return to the ATL (0.2329), particularly if multiple key supports (0.665/0.583/0.50) break and remain unrecaptured."
+        },
+        "base_target": {
+          "price": 1.12,
+          "percentage_change": 66.85,
+          "reasoning": "After an ATH break and retests, price sustains above prior highs and oscillates around the 1.272 extension (~1.12), reflecting a mature but orderly uptrend."
+        },
+        "bullish_target": {
+          "price": 1.63,
+          "percentage_change": 142.93,
+          "reasoning": "Strong secular uptrend advances through key extensions to the 2.000 Fibonacci extension (~1.63), achievable if price builds multi-month bases above 0.9325 and 1.12 with broad volume support."
+        },
+        "confidence": 0.35,
+        "key_factors": [
+          "Durability of ATH breakout and multi-month bases",
+          "Ability to hold above 0.9325 on weekly closes",
+          "Progression through 1.12 \u2192 1.22 \u2192 1.36 extensions",
+          "Macro crypto beta and volatility regime over the period",
+          "Absence of persistent distribution at major resistances"
+        ]
+      }
+    ],
+    "trend_direction": "bullish",
+    "confidence": 0.44,
+    "key_indicators": [
+      "Fibonacci retracements: 0.398/0.500/0.5827/0.6653/0.7828/0.8527; ATH 0.9325",
+      "Fibonacci extensions: 1.12/1.22/1.36/1.63 upon ATH break",
+      "Market structure: HH/HL since June ATL; acceptance above 61.8% pivot (0.665)",
+      "Breakout volume spike: ~3.85x market cap turnover",
+      "Patterns: bull flag/pennant and ascending triangle scenarios",
+      "Psychological levels: 0.70/0.75/0.80/1.00",
+      "Volatility regime: 30d vol ~76.18; risk of wide ranges",
+      "Provisional HVN/anchored VWAP support at 0.655\u20130.675 (to validate)"
+    ],
+    "risk_factors": [
+      "Loss of 0.665 on heavy volume (market-structure break) leading to 0.583/0.50 tests",
+      "Repeated rejections at 0.783/0.853 stalling trend below ATH",
+      "Thin zone 0.60\u20130.64 prone to fast backfills on downside",
+      "High volatility: whipsaws/stop-outs during expansions",
+      "Venue/liquidity uncertainties increasing slippage and false signals",
+      "Ownership concentration enabling distribution into strength"
+    ],
+    "opportunities": [
+      "Multiple daily/weekly closes above 0.665 \u2192 0.783 \u2192 0.853 confirming trend",
+      "Weekly close above 0.9325 (ATH) unlocking 1.12/1.22/1.36 extensions",
+      "Building a high-volume node around 0.665 improves dip-buy support",
+      "OBV/CVD making new highs on approaches to 0.783/0.853 indicates strong accumulation",
+      "Tight consolidations (flags/triangles) beneath resistance favor high-R breakouts"
+    ]
+  },
+  "fundamental_analysis": {
+    "method": "fundamental",
+    "methodology_description": "Bottom-up fundamental framework combining: (1) tokenomics and value accrual mapping (staking, fee routing, unlocks); (2) adoption trajectory (paid feeds, integrations, secured TVL share), (3) competitive moat vs Chainlink/Pyth (latency, liquidation-aware, RWA/NAV, AVS security); (4) risk assessment (oracle/security, regulatory/RWA, token supply); and (5) revenue-multiple valuation. Primary valuation uses price-to-fees (P/S) on illustrative ARR scenarios with haircuts for uncertain fee-to-token capture, cross-checked against comparable infra multiples. Near-term targets anchor to an execution-neutral band; mid/long-term targets reflect scenario-based ARR and multiple expansion on proof of adoption and fee routing clarity.",
+    "predictions": [
+      {
+        "timeframe": "1_month",
+        "current_price": 0.671193,
+        "bearish_target": {
+          "price": 0.48,
+          "percentage_change": -28.44,
+          "reasoning": "Post-listing momentum fades and unlock overhang dominates flows; no fee/ARR disclosures yet; high reported turnover normalizes; competitive headlines from incumbents. With weak near-term fee-to-token linkage, price reverts toward the lower bound of the execution-neutral band."
+        },
+        "base_target": {
+          "price": 0.68,
+          "percentage_change": 1.31,
+          "reasoning": "Consolidation within execution-neutral range ($0.63\u2013$0.84). Market waits for initial AVS operator details and integration updates; token supply dynamics are balanced by narrative support and early pilot traction."
+        },
+        "bullish_target": {
+          "price": 0.9,
+          "percentage_change": 34.11,
+          "reasoning": "Positive catalysts: AVS milestone preview (operators/slashing spec), lighthouse integration announcement, or preliminary fee telemetry. Market anticipates re-rate toward prior ATH on improved visibility, despite unresolved longer-term fee routing."
+        },
+        "confidence": 0.45,
+        "key_factors": [
+          "Upcoming unlocks and circulating supply growth",
+          "Quality of venue volume and liquidity depth",
+          "Announcements on AVS design (slashing, operator set)",
+          "Near-term integration newsflow (perps/money markets/RWA)",
+          "Any initial fee/ARR reporting or dashboards"
+        ]
+      },
+      {
+        "timeframe": "3_months",
+        "current_price": 0.671193,
+        "bearish_target": {
+          "price": 0.42,
+          "percentage_change": -37.44,
+          "reasoning": "Sequential unlocks without matching demand; incumbents win visible mandates; no third-party latency/freshness dashboards; fee routing to token remains unclear. Narrative premium compresses toward sub-execution-neutral levels."
+        },
+        "base_target": {
+          "price": 0.78,
+          "percentage_change": 16.2,
+          "reasoning": "Initial fundamentals come into view: first fee-paying integrations, early AVS operator metrics, and per-chain performance telemetry. Multiples stabilize as proof-of-execution emerges, nudging price toward the upper execution-neutral band."
+        },
+        "bullish_target": {
+          "price": 1.05,
+          "percentage_change": 56.5,
+          "reasoning": "2\u20133 lighthouse deployments (perps/money markets) plus preliminary ARR cadence and RED staking parameters. Market prices higher P/S on visible growth and a clearer path to fee capture or buybacks/distributions."
+        },
+        "confidence": 0.5,
+        "key_factors": [
+          "Count of fee-paying feeds and ARR run-rate",
+          "Per-chain latency/freshness uptime dashboards",
+          "AVS operator set size, staked assets, and slashing rules",
+          "Integration stickiness and early renewal indicators",
+          "Unlock absorption vs organic buy flows"
+        ]
+      },
+      {
+        "timeframe": "6_months",
+        "current_price": 0.671193,
+        "bearish_target": {
+          "price": 0.36,
+          "percentage_change": -46.37,
+          "reasoning": "Security/MEV mechanism setbacks or incident; competitive feature parity closes differentiation; RWA mandates delayed; fee-to-token linkage weak; unlocks continue. Investors demand hard cash flows, compressing multiples."
+        },
+        "base_target": {
+          "price": 0.95,
+          "percentage_change": 41.49,
+          "reasoning": "Visible ARR trajectory (low- to mid-8 figures annualized), initial OEV revenue share, and partial RED staking lock with objective AVS slashing. Improved confidence in durability and some multiple expansion."
+        },
+        "bullish_target": {
+          "price": 1.8,
+          "percentage_change": 168.0,
+          "reasoning": "10+ protocol integrations across L2s/appchains, Bolt adoption on high-throughput venues, 1\u20132 RWA/NAV SLAs, and codified fee routing (buybacks/staker distributions). Strong fee growth and reduced float via staking support a re-rating."
+        },
+        "confidence": 0.55,
+        "key_factors": [
+          "Annualized fees (ARR) and tier mix (standard vs Bolt/NAV/PoR)",
+          "Share of fees routed to buybacks/stakers (if adopted)",
+          "RED staking requirements and staked % of supply",
+          "OEV recapture ($) and liquidation-loss reduction metrics",
+          "Churn/migrations vs incumbents and incident track record"
+        ]
+      },
+      {
+        "timeframe": "1_year",
+        "current_price": 0.671193,
+        "bearish_target": {
+          "price": 0.3,
+          "percentage_change": -55.3,
+          "reasoning": "Incumbents solidify market share, fee growth disappoints, token accrual remains weak, and unlocks pressure price. Risk events or regulatory friction slow RWA/NAV adoption."
+        },
+        "base_target": {
+          "price": 1.13,
+          "percentage_change": 68.39,
+          "reasoning": "Probability-weighted fair value realization (~$323M MC) on $20\u2013$30M ARR trajectory with mid-teens P/S and a haircut for partial fee-to-token linkage. Demonstrated latency/security advantages and sticky integrations support multiples."
+        },
+        "bullish_target": {
+          "price": 2.5,
+          "percentage_change": 272.3,
+          "reasoning": "Strong execution: $60\u2013$90M ARR (premium Bolt/NAV/PoR mix), codified fee routing, meaningful RED staking lock, multiple flagship RWA mandates, and clear performance leadership. Market applies higher growth multiple with limited haircut."
+        },
+        "confidence": 0.6,
+        "key_factors": [
+          "ARR scale and visibility; renewal rates",
+          "Fee-to-token capture mechanism (buybacks/distributions) durability",
+          "RWA/NAV/PoR mandate count and SLA adherence",
+          "Measured superiority vs peers (latency/freshness, incident MTTR)",
+          "Token supply overhang progress (staked %, unlock absorption)"
+        ]
+      }
+    ],
+    "trend_direction": "bullish",
+    "confidence": 0.55,
+    "key_indicators": [
+      "Quarterly ARR and fee-paying feed count by tier",
+      "Percentage of fees routed to buybacks/stakers (if enabled)",
+      "Staked RED share and AVS operator metrics (slashing rules, restaked collateral, net APR)",
+      "Per-chain P95 latency, freshness windows, uptime, incident logs/MTTR",
+      "OEV recaptured ($) and liquidation-loss reduction vs baselines",
+      "RWA/NAV/PoR mandates, proof cadence, and auditability",
+      "Unlock calendar and circulating supply trajectory; top-holder concentration trends",
+      "Churn/migrations vs incumbents; secured TVL share on overlapping protocols"
+    ],
+    "risk_factors": [
+      "Oracle/security incidents or MEV mechanism gameability (OEV, liquidation-aware triggers)",
+      "Incumbent response (Chainlink/Pyth parity, pricing pressure, enterprise SLAs)",
+      "Token unlock overhang and holder concentration driving supply shocks",
+      "Weak fee-to-token linkage leading to multiple compression despite growth",
+      "Regulatory/data-licensing issues in RWA/NAV/PoR flows delaying mandates",
+      "Cross-chain coherence and relay/liveness failures during network stress"
+    ],
+    "opportunities": [
+      "Lighthouse wins in perps/money markets with public performance deltas (lower bad debt, fewer stale-price liquidations)",
+      "Flagship RWA/NAV SLAs with custodians/issuers (compliance-grade attestations and dashboards)",
+      "AVS go-live with objective slashing and mandatory RED staking, tightening float",
+      "Codified fee routing (buybacks/staker distributions) improving token value capture",
+      "Standardized OEV recapture with on-chain receipts and revenue share to protocols",
+      "Publisher/data partnerships yielding unique composites (NAV panels, PoR standards) that harden the data moat"
+    ]
+  },
+  "sentiment_analysis": {
+    "method": "sentiment",
+    "methodology_description": "Synthesis of three sentiment iterations: (1) community sentiment/engagement, (2) market psychology and positioning, and (3) news/narrative momentum. We triangulate price bias from qualitative and semi-quantitative signals: social mention velocity and engagement efficiency, KOL/co-announcement amplification, governance/developer activation, news coverage mix and positivity, and external risk appetite. We weight near-term sentiment drivers higher than long-term fundamentals, and adjust scenario confidence down with time horizon due to volatility and data gaps.",
+    "predictions": [
+      {
+        "timeframe": "1_month",
+        "current_price": 0.671,
+        "bearish_target": {
+          "price": 0.5,
+          "percentage_change": -25.5,
+          "reasoning": "Distribution by large holders into strength, unlock/FUD headlines, or any reliability incident during volatility. Sentiment exhausts near $0.75\u2013$0.80; engagement fades (ER drops), and negative/total mention ratio rises. Lack of metric-backed announcements (SLO/latency, OEV flows) causes fast mean reversion toward soft reload zones ($0.60\u2013$0.50)."
+        },
+        "base_target": {
+          "price": 0.75,
+          "percentage_change": 11.8,
+          "reasoning": "Constructive news cadence and partner co-signs sustain positive tone; social ER on technical threads ~1.0\u20131.4%, mention velocity > baseline; no major unlock shock or incidents. Price oscillates below ATH with tests of $0.75\u2013$0.80 while market digests progress on governance canon and early reliability telemetry."
+        },
+        "bullish_target": {
+          "price": 0.98,
+          "percentage_change": 46.1,
+          "reasoning": "Metric-rich catalysts (public SLO/latency dashboard, OEV beta receipts on-chain, liquidation-aware case study) plus partner amplification drive a breakout through $0.80 toward ATH ($0.93) and a momentum overshoot. KOLs echo data points; funding/volume quality on reputable venues confirms follow-through."
+        },
+        "confidence": 0.58,
+        "key_factors": [
+          "Mention velocity z-score vs 30d baseline",
+          "Engagement rate per impression (>1.2% on technical threads)",
+          "Partner co-announcements and retweet amplification",
+          "Whale exchange inflows/outflows near $0.75\u2013$0.93",
+          "Unlock calendar proximity and messaging clarity",
+          "Any reliability/SLO dashboard release"
+        ]
+      },
+      {
+        "timeframe": "3_months",
+        "current_price": 0.671,
+        "bearish_target": {
+          "price": 0.42,
+          "percentage_change": -37.3,
+          "reasoning": "Narrative stalls without proofs; competitor feature parity headlines; governance contention on oracle-critical changes; or broader risk-off. Rising negative sentiment share, declining DAU/MAU, and exchange inflows from top holders pressure price toward prior support bands."
+        },
+        "base_target": {
+          "price": 0.88,
+          "percentage_change": 31.1,
+          "reasoning": "Steady narrative execution: Bolt GA on more chains, initial OEV distributions, improving Discord DAU/MAU and AMA attendance, and visible governance canon/delegates. Media coverage remains net positive; sentiment lead times around announcements support higher lows and a grind toward/through ATH."
+        },
+        "bullish_target": {
+          "price": 1.15,
+          "percentage_change": 71.4,
+          "reasoning": "Compounding, verifiable wins: multiple integrations with quantified liquidation-loss reductions, recurring OEV revenue dashboards, and strong SLO adherence. Social momentum persists between news cycles; institutional RWAs/PoR posts from partners broaden mainstream coverage, driving sustained demand."
+        },
+        "confidence": 0.52,
+        "key_factors": [
+          "Sustained positive news mix with concrete metrics",
+          "DAO participation growth (unique voters, quorum rate)",
+          "Developer contributors/month and integration case studies",
+          "Funding rates/OI trend (if perps active) and absence of squeezes",
+          "Holder dispersion or exchange wallet labeling clarity",
+          "Macro crypto risk appetite and RWA regulatory headlines"
+        ]
+      },
+      {
+        "timeframe": "6_months",
+        "current_price": 0.671,
+        "bearish_target": {
+          "price": 0.3,
+          "percentage_change": -55.2,
+          "reasoning": "Prolonged sentiment deterioration from incidents or unmet expectations; unlock overhang + whale distribution; sector risk-off or adverse RWA/regulatory developments. Social and dev metrics trend down; coverage turns neutral/negative; governance polarization rises."
+        },
+        "base_target": {
+          "price": 1.05,
+          "percentage_change": 56.4,
+          "reasoning": "Narrative-product fit matures: reliability portal, broader Bolt adoption, and OEV mechanisms in production with visible flows. Sentiment maintains positive skew; builders and partners showcase measurable improvements; social engagement remains efficient."
+        },
+        "bullish_target": {
+          "price": 1.4,
+          "percentage_change": 108.7,
+          "reasoning": "RedStone becomes a go-to for RWA NAV and latency-sensitive perps across several chains with proven KPIs. KOL and mainstream coverage converge on a leadership narrative; strong governance/AVS clarity reduces risk premia. Momentum and network effects drive re-rating."
+        },
+        "confidence": 0.45,
+        "key_factors": [
+          "Reliability SLO adherence and incident transparency",
+          "Scale of OEV revenue recapture and distribution",
+          "TVL/usage of integrated protocols referencing RedStone feeds",
+          "Expansion into mainstream media via institutional partners",
+          "Competitor responses and pricing pressure",
+          "Macro cycle (rates/liquidity) and sector beta"
+        ]
+      },
+      {
+        "timeframe": "1_year",
+        "current_price": 0.671,
+        "bearish_target": {
+          "price": 0.25,
+          "percentage_change": -62.7,
+          "reasoning": "If competitive catch-up, regulatory drag on RWAs, or a major oracle incident erodes trust, sentiment can downshift to persistent risk aversion. Unlocks plus liquidity fragmentation exacerbate drawdowns."
+        },
+        "base_target": {
+          "price": 1.2,
+          "percentage_change": 78.8,
+          "reasoning": "Sustained narrative validation: entrenched RWA NAV deployments, multi-chain Bolt with SLAs, stable OEV revenues, and healthy governance participation. Positive social/news cycles reinforce a higher value band."
+        },
+        "bullish_target": {
+          "price": 1.8,
+          "percentage_change": 168.1,
+          "reasoning": "Category-lead narrative with durable proofs (latency, safety, RWA attestation standards) and strong partner flywheel. Widespread KOL and institutional endorsement plus consistent delivery keep sentiment in an optimistic, self-reinforcing regime."
+        },
+        "confidence": 0.4,
+        "key_factors": [
+          "Persistence of positive media/KOL coverage with metrics",
+          "Institutional RWA endorsements and standardized PoR",
+          "Governance maturity (delegate program, voter renewal)",
+          "Holder distribution normalization over time",
+          "Macro and crypto cycle positioning"
+        ]
+      }
+    ],
+    "trend_direction": "bullish",
+    "confidence": 0.52,
+    "key_indicators": [
+      "Social mention velocity z-score (RedStone/RED/RWA/NAV terms)",
+      "Engagement rate per impression (threads vs announcements)",
+      "Partner co-announcement amplification (retweets, reach)",
+      "Discord DAU/MAU, AMA attendance, docs-to-Discord conversion",
+      "Governance activation (unique voters, quorum, renewal rate)",
+      "Developer contributors/month, time-to-merge, new integrations",
+      "KOL sentiment (infra/RWA thought leaders) and coverage volume",
+      "Funding rates/OI (if perps live), exchange depth on reputable venues",
+      "Top-holder exchange inflows/outflows; unlock calendar proximity",
+      "Release of reliability dashboards, OEV on-chain receipts, PoR attestations"
+    ],
+    "risk_factors": [
+      "Extreme holder concentration and unlock overhang enabling distribution",
+      "Any reliability/SLO incident or unexplained price feed anomaly",
+      "RWA data provenance or regulatory setbacks dampening institutional narrative",
+      "Competitor feature parity reducing differentiation (latency, liquidation-aware, OEV)",
+      "Overextended sentiment without metric-backed follow-through",
+      "Venue/liquidity quality risks causing slippage and volatility spikes"
+    ],
+    "opportunities": [
+      "Public SLO/latency portal and transparent incident postmortems",
+      "On-chain OEV revenue distribution with dashboards and audits",
+      "Liquidation-aware integrations showing quantifiable bad-debt/slippage reductions",
+      "Flagship institutional RWA NAV integrations with standardized PoR",
+      "Tier-1 CEX listing depth and multi-chain Bolt GA with benchmarks",
+      "Governance canon + delegate program improving participation and trust"
+    ]
+  },
+  "consensus": {
+    "consensus_predictions": [
+      {
+        "timeframe": "1_month",
+        "current_price": 0.0,
+        "bearish_target": {
+          "price": 0.54,
+          "percentage_change": 0.0,
+          "reasoning": "Probability-weighted bear case reflects a daily close below 0.665 on rising volume, softening engagement/mention velocity, and unlock-driven supply. With thin liquidity in the 0.60\u20130.64 zone, downside can accelerate toward 0.58\u20130.50. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "base_target": {
+          "price": 0.74,
+          "percentage_change": 0.0,
+          "reasoning": "Most likely outcome: constructive sentiment and flow keep price holding above the 0.665 pivot, with repeated tests of 0.75\u20130.78. No decisive ATH run yet without metric-backed catalysts. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "bullish_target": {
+          "price": 0.94,
+          "percentage_change": 0.0,
+          "reasoning": "Metric-rich catalysts (reliability/latency dashboard, early OEV receipts, credible partner amplification) plus strong volume and OBV/CVD follow-through result in a breakout through 0.80 toward the ATH zone (0.93\u20130.95). Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "confidence": 0.53,
+        "key_factors": [
+          "Closes relative to 0.665 pivot (support) and 0.783 (resistance)",
+          "Volume/OBV/CVD confirmation on approaches to 0.75\u20130.78",
+          "Social mention velocity and engagement rate per impression",
+          "Unlock calendar and top-holder exchange flows",
+          "Quality of venue liquidity and slippage on breakouts/breakdowns",
+          "Presence/absence of metric-backed announcements (SLO/latency, OEV receipts)"
+        ]
+      },
+      {
+        "timeframe": "3_months",
+        "current_price": 0.0,
+        "bearish_target": {
+          "price": 0.46,
+          "percentage_change": 0.0,
+          "reasoning": "Sequential unlocks without matching demand, competitor mandate wins, or any reliability incident push structure back to prior acceptance areas (0.50\u20130.42). Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "base_target": {
+          "price": 0.86,
+          "percentage_change": 0.0,
+          "reasoning": "Gradual grind higher as initial integrations/metrics appear (early ARR telemetry, AVS/operator previews). Expect repeated tests and absorption of 0.78\u20130.85, with an ATH challenge in sight. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "bullish_target": {
+          "price": 1.1,
+          "percentage_change": 0.0,
+          "reasoning": "Clear AVS operator/slashing design, partner co-announcements, and visible fee telemetry allow a break and hold above ATH (0.93\u20130.95), extending toward 1.05\u20131.15. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "confidence": 0.5,
+        "key_factors": [
+          "Weekly closes above 0.783/0.853 and ability to convert into support",
+          "Emergence of fee-paying integrations and ARR run-rate visibility",
+          "AVS operator set details (slashing, collateral, staked %), and reliability SLOs",
+          "Competitor headlines and pricing/latency parity",
+          "Liquidity depth on reputable venues and unlock absorption",
+          "Macro crypto beta and risk appetite"
+        ]
+      },
+      {
+        "timeframe": "6_months",
+        "current_price": 0.0,
+        "bearish_target": {
+          "price": 0.35,
+          "percentage_change": 0.0,
+          "reasoning": "Structural failure (loss of 0.665 and 0.583) and weak execution (limited ARR, unclear fee capture) compress narrative premia, revisiting 0.40\u20130.30. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "base_target": {
+          "price": 1.0,
+          "percentage_change": 0.0,
+          "reasoning": "ATH break-and-hold with modest consolidation; early ARR trajectory and partial fee-capture signals support a sustained range near 0.95\u20131.05. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "bullish_target": {
+          "price": 1.38,
+          "percentage_change": 0.0,
+          "reasoning": "Measurable adoption and value capture push through 1.12/1.22 extensions toward 1.36\u20131.40, supported by healthy volume and stable risk regime. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "confidence": 0.52,
+        "key_factors": [
+          "Persistence of weekly higher-high/higher-low structure and holds above ATH",
+          "ARR scale and mix (standard vs premium feeds), early OEV revenue share",
+          "Clarity on fee-to-token linkage (buybacks/staker distributions) and staking lock",
+          "Reliability track record (SLO adherence, incident transparency)",
+          "Unlock absorption and holder concentration trends",
+          "Macro liquidity/volatility regime"
+        ]
+      },
+      {
+        "timeframe": "1_year",
+        "current_price": 0.0,
+        "bearish_target": {
+          "price": 0.27,
+          "percentage_change": 0.0,
+          "reasoning": "Incidents/regulatory drag, weak fee growth, and unresolved value capture under unlock pressure drive a durable de-rating toward 0.30\u20130.23. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "base_target": {
+          "price": 1.16,
+          "percentage_change": 0.0,
+          "reasoning": "Execution-neutral fair value: $20\u201330M ARR trajectory with partial fee-to-token linkage and sticky integrations justifies consolidation around 1.12\u20131.20. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "bullish_target": {
+          "price": 1.7,
+          "percentage_change": 0.0,
+          "reasoning": "Multiple flagship deployments (RWA/NAV, perps), visible ARR and codified buyback/distribution mechanics, plus staking lock support a re-rating into 1.63\u20131.80. Tail upside to ~2.50 requires $60\u201390M ARR and durable fee routing. Percentage change is set to 0 because current_price is a placeholder at 0; use absolute prices for interpretation."
+        },
+        "confidence": 0.55,
+        "key_factors": [
+          "ARR scale/visibility and renewal rates",
+          "Durability of fee capture (buybacks/distributions) and RED staking lock",
+          "Institutional RWA/NAV mandates and SLA adherence",
+          "Competitive landscape (latency, pricing, SLAs) and incident track record",
+          "Macro liquidity and regulatory climate affecting RWA/data flows"
+        ]
+      }
+    ],
+    "overall_trend": "bullish",
+    "average_confidence": 0.525,
+    "risk_level": "high",
+    "risk_reward_ratio": 2.5,
+    "strongest_signals": [
+      "Sustained holds above 0.665 with rising OBV/CVD on approaches to 0.78\u20130.85",
+      "Weekly close and hold above prior ATH (0.93\u20130.95) confirming trend",
+      "Emergence of ARR/fee telemetry and AVS operator/slashing details",
+      "Public reliability/SLO dashboards and transparent incident postmortems",
+      "Partner co-announcements with measurable KPIs (OEV receipts, liquidation-loss reductions)"
+    ],
+    "conflicting_signals": [
+      "Near-term TA optimism vs fundamental call for consolidation below 0.78",
+      "Aggressive 6\u201312M bull targets (1.8\u20132.5) vs TA extensions topping near 1.36\u20131.63",
+      "Provisional nature of HVN/A-VWAP support near 0.655\u20130.675",
+      "Uncertain fee-to-token linkage despite adoption narratives"
+    ],
+    "recommendation": "buy",
+    "recommendation_reasoning": "The consensus base path is upward with an ATH challenge in 3\u20136 months and a 12-month consolidation band around 1.12\u20131.20, contingent on visible ARR and partial fee capture. While overall risk is high (unlock/incident/competitor risks, elevated volatility), upside scenarios to 1.36\u20131.80 are credible with both technical confirmation (ATH break-and-hold) and fundamental validation (adoption, fee telemetry, AVS clarity). Tactically, favor staged entries while price holds above the 0.665 pivot; reduce risk on a daily close below 0.665 and reassess near 0.58\u20130.50. Note: percentage_change fields are set to 0 due to the required current_price placeholder of 0; use absolute target prices for decision-making. The risk-reward ratio (~2.5) is assessed versus the last observed market price context rather than the placeholder current price."
+  },
+  "market_conditions": "Volatile-bullish: strong momentum and turnover with elevated 30d volatility; risk appetite improving but prone to sharp reversals.",
+  "sector_performance": "Oracle/data middleware bid on RWA and perps narratives; leaders outperform while smaller names show high dispersion and event-driven spikes.",
+  "major_assumptions": [
+    "BTC/ETH stay neutral-to-positive, keeping crypto beta supportive.",
+    "Regulatory posture remains status quo (no sudden restrictive actions); MiCA continues rolling out; RWA guidance incrementally clarifies.",
+    "Liquidity on major CEX/DEX remains adequate to absorb moderate unlocks without persistent dislocations.",
+    "Competitive landscape (Chainlink/Pyth) advances but does not fully erase differentiation on latency/RWA/NAV/OEV.",
+    "Project execution yields initial ARR/AVS/operator details within 3\u20136 months.",
+    "No severe reliability/price-feed incidents; any issues see rapid, transparent remediation."
+  ],
+  "limitations": [
+    "Data quality is medium (score 50): missing depth/MA/correlation and liquidity fields; some placeholders (-1) reduce precision.",
+    "Holder concentration is extreme (top 100 \u224899%, top 10 \u224866%); real-time whale flows not provided.",
+    "Venue/liquidity signals are inconsistent (mixed exchange lists, absent bid-ask/market depth); perps OI/funding not available.",
+    "Macro/regulatory developments after the knowledge cutoff may not be fully reflected; scenario probabilities could shift quickly.",
+    "Cycle phase: Micro is in expansion after a breakout; broader market likely mid-cycle with rotation and frequent shakeouts.",
+    "Regulatory environment: Monitor RWA/data-licensing guidance, oracle accountability, and any SEC/MiCA enforcement changes.",
+    "Macro factors: Global liquidity, USD strength, and rate path; risk-off shocks (rates spike, dollar surge) would compress multiples.",
+    "Sector trends: Latency/reliability SLAs, liquidation-aware feeds, OEV revenue sharing, and RWA/NAV attestations; competitor parity risks on pricing/SLAs.",
+    "Black swans: Major oracle incident or exploit, sudden regulatory crackdown on data/RWA flows, large exchange/market-maker stress, stablecoin de-peg, or significant geopolitical/macro shock."
+  ]
+}

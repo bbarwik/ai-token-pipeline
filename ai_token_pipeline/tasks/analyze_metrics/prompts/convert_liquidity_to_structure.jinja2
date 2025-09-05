@@ -1,0 +1,57 @@
+# Convert Liquidity Search Results to Structured Data
+
+Extract structured liquidity metrics from the search results below.
+
+## Search Results
+
+{{ search_results }}
+
+## Required Structure
+
+Extract the following liquidity information:
+
+### Total Value Locked (TVL)
+- **total_value_locked**: Total TVL across all protocols in USD (number)
+- **tvl_change_24h**: 24-hour TVL change percentage (number or null)
+- **tvl_change_7d**: 7-day TVL change percentage (number or null)
+- **tvl_change_30d**: 30-day TVL change percentage (number or null)
+
+### Primary Liquidity Pools
+List of primary liquidity pools. For each pool include:
+- **pool_name**: Pool identifier (e.g., "Uniswap V3 ETH/USDC")
+- **dex**: DEX name (e.g., "Uniswap V3")
+- **pair**: Trading pair (e.g., "ETH/USDC")
+- **tvl_usd**: Pool TVL in USD (number)
+- **volume_24h_usd**: 24-hour volume in USD (number or null)
+- **fee_tier**: Fee tier percentage (number or null)
+- **apr**: Annual percentage rate/yield (number or null)
+
+### Liquidity Distribution
+- **dex_liquidity_percentage**: Percentage of liquidity on DEXs (number or null)
+- **cex_liquidity_percentage**: Percentage of liquidity on CEXs (number or null)
+- **top_3_pools_concentration**: % of liquidity in top 3 pools (number or null)
+- **liquidity_providers_count**: Number of liquidity providers (integer or null)
+
+### Market Depth
+- **depth_2_percent_usd**: Order book depth within 2% (number or null)
+- **depth_5_percent_usd**: Order book depth within 5% (number or null)
+- **depth_10_percent_usd**: Order book depth within 10% (number or null)
+- **slippage_100k_usd**: Slippage for $100k trade percentage (number or null)
+
+### Liquidity Health
+- **liquidity_score**: Overall liquidity score 0-100 (number or null)
+- **liquidity_rating**: Rating (e.g., "High", "Medium", "Low") (string or null)
+- **liquidity_issues**: List of identified issues (list of strings or null)
+- **recommendations**: List of recommendations (list of strings or null)
+
+## Instructions
+
+1. Extract ONLY verifiable liquidity data from the search results
+2. Use null for unavailable values
+3. Convert all TVL and volume to USD
+4. Express percentages and APRs as decimals (e.g., 5.5% → 5.5)
+5. Include all mentioned primary pools
+6. Calculate concentration metrics if individual pool data is available
+7. Do not estimate missing depth or slippage values
+
+Provide the extracted data matching the LiquidityMetrics structure exactly.

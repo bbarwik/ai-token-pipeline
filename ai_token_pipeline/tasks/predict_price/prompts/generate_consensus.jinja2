@@ -1,0 +1,44 @@
+# Generate Final Consensus Predictions
+
+Create the final consensus price predictions based on the integrated analysis.
+
+## Consensus Analysis
+{{ consensus_analysis }}
+
+## Current Price
+${{ current_price }}
+
+# Requirements
+
+Generate structured consensus predictions:
+
+1. **Consensus Predictions by Timeframe**
+   For each timeframe (1_month, 3_months, 6_months, 1_year):
+   - Current price: {{ current_price }}
+   - Bearish target: price, percentage change, reasoning
+   - Base target: price, percentage change, reasoning
+   - Bullish target: price, percentage change, reasoning
+   - Overall confidence (0-1)
+   - Key factors for this specific timeframe
+
+2. **Overall Market Assessment**
+   - Overall trend: strongly_bearish, bearish, neutral, bullish, or strongly_bullish
+   - Average confidence across all predictions
+   - Trend should reflect the base case scenarios
+
+3. **Risk Assessment**
+   - Risk level: very_low, low, medium, high, or very_high
+   - Risk-reward ratio (potential upside / potential downside)
+   - Consider both systematic and idiosyncratic risks
+
+4. **Key Insights**
+   - Strongest signals (bullish or bearish)
+   - Conflicting signals where methods disagree
+   - Critical factors that could change the outlook
+
+5. **Investment Recommendation**
+   - Recommendation: strong_buy, buy, hold, sell, or strong_sell
+   - Detailed reasoning for the recommendation
+   - Consider risk tolerance and time horizon
+
+Ensure predictions are internally consistent and realistic. The base case should be the most probable outcome, with bear and bull cases representing reasonable but less likely scenarios.

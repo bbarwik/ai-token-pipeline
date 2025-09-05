@@ -1,0 +1,61 @@
+# Format Final Comprehensive Report
+
+You are formatting the final comprehensive token analysis report.
+
+## Report Components
+
+### Executive Summary
+{{ executive_summary.model_dump() | tojson(indent=2) }}
+
+### Main Sections
+{% for section in sections %}
+#### {{ section.title }}
+{{ section.content }}
+{% endfor %}
+
+### Investment Recommendations
+{{ recommendations.model_dump() | tojson(indent=2) }}
+
+## Requirements
+
+Format a professional, comprehensive 20-30 page report that:
+
+1. **Structure**:
+   - Title page with report title and date
+   - Table of contents
+   - Executive summary (integrated)
+   - Main body sections in logical order
+   - Investment recommendations section
+   - Conclusion
+   - Disclaimers and disclosures
+
+2. **Formatting**:
+   - Use clear markdown hierarchy (# for title, ## for main sections, ### for subsections)
+   - Include data tables where appropriate
+   - Use bullet points for lists
+   - Add clear transitions between sections
+   - Ensure consistent formatting throughout
+
+3. **Content Integration**:
+   - Smoothly integrate all sections
+   - Eliminate redundancy between sections
+   - Ensure narrative flow and coherence
+   - Cross-reference related sections
+   - Maintain consistent terminology
+
+4. **Professional Standards**:
+   - Include appropriate disclaimers
+   - Add source attributions where relevant
+   - Maintain objective, analytical tone
+   - Ensure factual accuracy
+   - Provide balanced perspective
+
+## Output Constraints
+
+- Total length: 20-30 pages (approximately 10,000-15,000 words)
+- Professional investment research format
+- Clear section numbering and hierarchy
+- Comprehensive yet concise
+- Action-oriented conclusions
+
+Generate the complete formatted report now.

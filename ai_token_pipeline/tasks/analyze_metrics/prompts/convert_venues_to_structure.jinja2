@@ -1,0 +1,44 @@
+# Convert Trading Venues Search Results to Structured Data
+
+Extract structured trading venue information from the search results below.
+
+## Search Results
+
+{{ search_results }}
+
+## Required Structure
+
+Extract the following trading venue information:
+
+### Exchanges
+List of exchanges where the token is traded. For each exchange include:
+- **name**: Exchange name (e.g., "Binance", "Uniswap V3")
+- **type**: Either "CEX" (centralized) or "DEX" (decentralized)
+- **volume_24h_usd**: 24-hour trading volume in USD (number or null)
+- **volume_percentage**: Percentage of total volume (number or null)
+
+### Trading Pairs
+Dictionary mapping exchange names to their trading pairs. For each pair include:
+- **pair**: Trading pair symbol (e.g., "BTC/USDT")
+- **base_currency**: Base currency symbol
+- **quote_currency**: Quote currency symbol  
+- **volume_24h_usd**: 24-hour volume for this pair (number or null)
+
+### Total Metrics
+- **total_volume_24h_usd**: Total 24h volume across all exchanges (number or null)
+- **exchange_count**: Total number of exchanges (integer)
+- **trading_pair_count**: Total number of trading pairs (integer)
+- **primary_exchange**: Name of the primary exchange by volume (string or null)
+- **primary_trading_pair**: Most traded pair by volume (string or null)
+
+## Instructions
+
+1. Extract ONLY verifiable information from the search results
+2. Use null for unavailable numeric values
+3. Include all mentioned exchanges, both CEX and DEX
+4. Preserve exact exchange names as found
+5. Convert volume strings to numbers (e.g., "$1.5M" → 1500000)
+6. Calculate percentages if total volume and individual volumes are known
+7. Group trading pairs by exchange name exactly as listed
+
+Provide the extracted data matching the TradingVenues structure exactly.

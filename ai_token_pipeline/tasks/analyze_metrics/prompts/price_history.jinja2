@@ -1,0 +1,85 @@
+# Price History Research Task
+
+Research comprehensive price history and technical analysis for **{{ token_name }} ({{ token_symbol }})**.
+
+## Token Context
+- Name: {{ token_name }}
+- Symbol: {{ token_symbol }}
+{% if launch_date %}
+- Launch Date: {{ launch_date }}
+{% endif %}
+
+## Research Requirements
+
+You must gather detailed historical price data and technical indicators. Find:
+
+### 1. Historical Price Data Points
+Provide key price milestones:
+- **Launch price** (if available)
+- **Monthly highs/lows** for past year
+- **Quarterly prices** for entire history
+- **Major milestone prices** (e.g., $1, $10, $100 first reached)
+
+Format each data point with:
+- Date (YYYY-MM-DD)
+- Price (USD)
+- Context (if relevant)
+
+### 2. Moving Averages (Current)
+- **MA20** (20-day moving average)
+- **MA50** (50-day moving average)
+- **MA200** (200-day moving average)
+- Current price position relative to MAs
+
+### 3. Support & Resistance Levels
+- **Major support levels** (at least 3)
+- **Major resistance levels** (at least 3)
+- Historical significance of each level
+
+### 4. Volatility Analysis
+- **7-day volatility** (percentage)
+- **30-day volatility** (percentage)
+- **90-day volatility** (percentage)
+- **1-year volatility** (percentage)
+
+### 5. Correlation Analysis
+- **Correlation with Bitcoin** (coefficient -1 to 1)
+- **Correlation with Ethereum** (coefficient -1 to 1)
+- Interpretation of correlations
+
+### 6. Major Price Events
+For each significant price movement (>20% in a day):
+- **Date**
+- **Price change** (percentage and USD)
+- **Cause/catalyst** (news, announcement, market event)
+- **Volume during event**
+
+## Search Strategy
+
+Perform targeted historical searches:
+1. "{{ token_name }} {{ token_symbol }} price history chart all time"
+2. "{{ token_symbol }} historical prices launch {{ launch_date if launch_date else '' }}"
+3. "{{ token_name }} technical analysis MA support resistance"
+4. "{{ token_symbol }} price volatility correlation Bitcoin Ethereum"
+5. "{{ token_name }} major price movements events crashes pumps"
+6. "{{ token_symbol }} TradingView technical indicators analysis"
+
+## Data Sources to Check
+
+- TradingView (technical indicators)
+- CoinGecko (historical data)
+- CoinMarketCap (price history)
+- Messari (analytics and events)
+- CryptoCompare (historical data API)
+- Major crypto news sites (for event context)
+
+## Data Quality Requirements
+
+- Provide specific dates and prices
+- Include at least 10-20 historical data points
+- Identify real support/resistance levels from history
+- Calculate realistic correlations
+- Link major events to actual news/catalysts
+- Use USD prices throughout
+
+Remember: Focus on significant price movements and technically important levels.

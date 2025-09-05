@@ -1,0 +1,72 @@
+# Token Holder Analysis Task
+
+Research comprehensive holder distribution data for **{{ token_name }} ({{ token_symbol }})**.
+
+## Token Context
+- Name: {{ token_name }}
+- Symbol: {{ token_symbol }}
+- Blockchain: {{ blockchain }}
+{% if contract_address %}
+- Contract: {{ contract_address }}
+{% endif %}
+{% if total_supply %}
+- Total Supply: {{ total_supply }}
+{% endif %}
+{% if circulating_supply %}
+- Circulating Supply: {{ circulating_supply }}
+{% endif %}
+
+## Research Requirements
+
+You must search for and analyze token holder distribution patterns. Find:
+
+### 1. Holder Statistics
+- **Total number of unique holders** (exact count or estimate)
+- **30-day holder growth** percentage
+- **Average holding size** per address
+- **Median holding size** per address
+
+### 2. Concentration Metrics
+- **Top 10 holders** - percentage of supply held
+- **Top 100 holders** - percentage of supply held
+- **Whale addresses** (major holders, can be anonymized labels)
+
+### 3. Institutional & Exchange Holdings
+- **Known institutional holders** (funds, companies)
+- **Exchange wallets** (Binance, Coinbase, etc.)
+- Their approximate holdings
+
+### 4. Distribution Analysis
+- Calculate a **distribution score** (0-100)
+  - 100 = highly decentralized
+  - 0 = highly centralized
+- Consider factors:
+  - Whale concentration
+  - Number of holders vs market cap
+  - Growth in holder count
+
+## Search Strategy
+
+Perform multiple targeted searches:
+1. "{{ token_name }} {{ token_symbol }} holder count addresses distribution"
+2. "{{ token_symbol }} whale addresses top holders concentration"
+3. "{{ token_name }} exchange wallets institutional holders"
+4. "{{ token_symbol }} holder statistics growth blockchain explorer"
+5. "{{ token_name }} token distribution decentralization analysis"
+
+## Data Sources to Check
+
+- Blockchain explorers (Etherscan, BscScan, Solscan, etc.)
+- Analytics platforms (Nansen, Dune Analytics, Glassnode)
+- Token tracking sites (CoinGecko, CoinMarketCap)
+- DeFi analytics (DeFiLlama, DeBank)
+
+## Data Quality Requirements
+
+- Provide specific numbers where available
+- Use blockchain data as primary source
+- Include known wallet labels (exchanges, funds)
+- Calculate realistic distribution scores
+- If exact data unavailable, provide reasonable estimates
+
+Remember: Focus on actual on-chain data and verifiable holder information.

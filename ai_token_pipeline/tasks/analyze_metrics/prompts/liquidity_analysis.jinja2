@@ -1,0 +1,94 @@
+# Liquidity Analysis Task
+
+Research comprehensive liquidity metrics and TVL for **{{ token_name }} ({{ token_symbol }})**.
+
+## Token Context
+- Name: {{ token_name }}
+- Symbol: {{ token_symbol }}
+- Blockchain: {{ blockchain }}
+{% if contract_address %}
+- Contract: {{ contract_address }}
+{% endif %}
+
+## Research Requirements
+
+You must analyze liquidity depth across all venues. Find:
+
+### 1. Total Value Locked (TVL)
+- **Total TVL** across all protocols (USD)
+- **TVL breakdown by protocol/platform**
+- **TVL growth** over past 30 days
+
+### 2. Primary Liquidity Pools
+For each major pool, provide:
+- **Pool name** (e.g., TOKEN/USDT on Uniswap V3)
+- **TVL** in the pool (USD)
+- **APY/APR** for liquidity providers
+- **24h volume** in the pool
+- **Fee tier** (if applicable)
+
+List at least the top 5-10 pools by TVL.
+
+### 3. Exchange Listings
+- **CEX listings** (all centralized exchanges)
+- **DEX listings** (all decentralized exchanges)
+- Most liquid venues
+
+### 4. Market Depth
+- **2% depth** (USD needed to move price ±2%)
+- **Bid-ask spread** (average percentage)
+- **Order book depth** on major exchanges
+
+### 5. Liquidity Distribution
+- **Primary trading pairs** by volume
+- **Chain deployments** (which blockchains)
+- **Cross-chain bridges** available
+
+### 6. Pool Addresses
+For major chains, provide:
+- **Ethereum pools** (addresses)
+- **BSC pools** (addresses)
+- **Other chain pools** (Polygon, Arbitrum, etc.)
+
+### 7. Liquidity Score
+Calculate overall liquidity health (0-100):
+- 90-100: Excellent (deep liquidity, many venues)
+- 70-89: Good (adequate for most trades)
+- 50-69: Moderate (some slippage expected)
+- Below 50: Poor (limited liquidity)
+
+Consider:
+- Number of venues
+- Market depth
+- TVL relative to market cap
+- Spread and slippage
+
+## Search Strategy
+
+Perform comprehensive liquidity searches:
+1. "{{ token_name }} {{ token_symbol }} TVL total value locked DeFi"
+2. "{{ token_symbol }} liquidity pools Uniswap PancakeSwap Curve"
+3. "{{ token_name }} market depth order book liquidity"
+4. "{{ token_symbol }} pool addresses Ethereum BSC Polygon"
+5. "{{ token_name }} DEX CEX listings exchanges liquidity"
+6. "{{ token_symbol }} DeFiLlama TVL protocols staking"
+
+## Data Sources to Check
+
+- DeFiLlama (TVL data)
+- DEXTools (DEX liquidity)
+- Uniswap Info (pool data)
+- Dexscreener (pool analytics)
+- CoinGecko (liquidity scores)
+- Individual DEX analytics
+
+## Data Quality Requirements
+
+- Provide specific TVL numbers in USD
+- List actual pool addresses where available
+- Include APY/fee data for major pools
+- Calculate realistic liquidity scores
+- Note which chains have deployments
+- Use current data (within 24 hours)
+
+Remember: Liquidity is crucial for trading - be thorough in identifying all pools and venues.

@@ -1,0 +1,73 @@
+# Convert Community Search Results to Structured Data
+
+Extract structured community analysis from the search results below.
+
+## Search Results
+
+{{ search_results }}
+
+## Required Structure
+
+Extract the following community information:
+
+### Platform Metrics
+- **discord_members**: Number of Discord members (integer or null)
+- **discord_active_users**: Active Discord users (integer or null)
+- **telegram_members**: Number of Telegram members (integer or null)
+- **telegram_active_users**: Active Telegram users (integer or null)
+- **twitter_followers**: Twitter/X followers count (integer or null)
+- **twitter_engagement_rate**: Twitter engagement rate percentage (number or null)
+- **reddit_subscribers**: Reddit community subscribers (integer or null)
+- **reddit_active_users**: Active Reddit users (integer or null)
+
+### Developer Metrics
+- **github_contributors**: Number of GitHub contributors (integer or null)
+- **github_stars**: GitHub repository stars (integer or null)
+- **github_forks**: GitHub repository forks (integer or null)
+- **monthly_commits**: Average monthly commits (integer or null)
+- **active_developers**: Currently active developers (integer or null)
+- **code_frequency**: Code commit frequency description (string or null)
+
+### Community Growth
+- **community_growth_30d**: 30-day growth percentage (number or null)
+- **community_growth_90d**: 90-day growth percentage (number or null)
+- **community_growth_1y**: 1-year growth percentage (number or null)
+- **growth_trend**: Growth trend description (string or null)
+
+### Engagement Metrics
+- **daily_active_addresses**: Daily active blockchain addresses (integer or null)
+- **weekly_active_addresses**: Weekly active blockchain addresses (integer or null)
+- **monthly_active_addresses**: Monthly active blockchain addresses (integer or null)
+- **governance_participation_rate**: Governance voting participation % (number or null)
+- **proposal_count**: Number of governance proposals (integer or null)
+
+### Sentiment Analysis
+- **overall_sentiment**: Overall sentiment (e.g., "Positive", "Neutral", "Negative") (string or null)
+- **sentiment_score**: Numerical sentiment score 0-100 (number or null)
+- **key_community_concerns**: List of main community concerns (list of strings or null)
+- **community_strengths**: List of community strengths (list of strings or null)
+
+### Key Influencers
+List of key community influencers/leaders. For each include:
+- **name**: Name or handle (string)
+- **platform**: Primary platform (e.g., "Twitter", "Discord")
+- **followers**: Follower count (integer or null)
+- **role**: Role in community (string or null)
+
+### Community Events
+List of recent community events (list of strings or null)
+
+### Notable Initiatives
+List of community-driven initiatives (list of strings or null)
+
+## Instructions
+
+1. Extract ONLY verifiable community metrics from the search results
+2. Use null for unavailable values
+3. Convert percentages to decimals (e.g., 5.5% → 5.5)
+4. Include exact counts where available
+5. Focus on current/recent metrics
+6. Do not estimate or interpolate missing values
+7. Include sentiment only if explicitly analyzed in results
+
+Provide the extracted data matching the CommunityAnalysis structure exactly.

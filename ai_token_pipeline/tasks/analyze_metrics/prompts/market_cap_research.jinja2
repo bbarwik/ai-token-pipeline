@@ -1,0 +1,58 @@
+# Market Cap Research Task
+
+Research comprehensive market capitalization and price metrics for **{{ token_name }} ({{ token_symbol }})**.
+
+## Token Context
+- Name: {{ token_name }}
+- Symbol: {{ token_symbol }}
+- Blockchain: {{ blockchain }}
+{% if contract_address %}
+- Contract: {{ contract_address }}
+{% endif %}
+
+## Research Requirements
+
+You must search for and provide SPECIFIC, ACCURATE market data. Use multiple search queries to find:
+
+### 1. Current Market Metrics
+- **Current market capitalization** (exact USD value)
+- **Fully diluted valuation** (if applicable)
+- **Current price** in USD
+- **Market cap ranking** (position among all cryptocurrencies)
+
+### 2. Trading Volume
+- **24-hour trading volume** in USD
+- **Volume trends** over past week
+
+### 3. Price Changes
+- **24-hour price change** (percentage)
+- **7-day price change** (percentage)
+- **30-day price change** (percentage)
+
+### 4. Historical Extremes
+- **All-time high price** and date
+- **All-time low price** and date
+- Distance from ATH/ATL
+
+### 5. Volatility Metrics
+- **30-day price volatility**
+- **Market dominance** (if applicable)
+
+## Search Strategy
+
+Perform multiple targeted searches:
+1. "{{ token_name }} {{ token_symbol }} market cap current price"
+2. "{{ token_symbol }} trading volume 24h market data"
+3. "{{ token_name }} all time high ATH price history"
+4. "{{ token_symbol }} price change 7 day 30 day volatility"
+5. "{{ token_name }} market cap rank crypto ranking"
+
+## Data Quality Requirements
+
+- Use only data from reputable sources (CoinGecko, CoinMarketCap, DeFiLlama, etc.)
+- Ensure all prices are in USD
+- Provide the most recent data available
+- If exact data is unavailable, use reasonable estimates based on available information
+- All numerical values must be realistic and properly scaled
+
+Remember: This is real-time market data research. Search for the most current information available.

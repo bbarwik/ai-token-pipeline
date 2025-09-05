@@ -1,0 +1,72 @@
+# Trading Venues Research Task
+
+Research all trading venues and exchange listings for **{{ token_name }} ({{ token_symbol }})**.
+
+## Token Context
+- Name: {{ token_name }}
+- Symbol: {{ token_symbol }}
+- Blockchain: {{ blockchain }}
+
+## Research Requirements
+
+You must identify ALL trading venues where this token is available. Find:
+
+### 1. Exchange Listings
+For each exchange, provide:
+- **Exchange name**
+- **Trading volume** (24h USD)
+- **Market share** (percentage of total volume)
+- **Listing date** (if available)
+
+Include both:
+- **Centralized exchanges** (CEX): Binance, Coinbase, Kraken, etc.
+- **Decentralized exchanges** (DEX): Uniswap, PancakeSwap, etc.
+
+### 2. Trading Pairs
+For major exchanges, list:
+- **Available trading pairs** (e.g., TOKEN/USDT, TOKEN/BTC, TOKEN/ETH)
+- **Volume per pair** (if available)
+- **Most liquid pairs**
+
+### 3. Volume Distribution
+- **Volume breakdown by exchange** (percentages)
+- **CEX vs DEX volume split**
+- **Geographic distribution** (if data available)
+  - Asia
+  - Europe
+  - Americas
+  - Other
+
+### 4. Derivative Markets
+- **Futures trading** venues (if any)
+- **Options trading** venues (if any)
+- **Perpetual contracts** availability
+
+## Search Strategy
+
+Perform comprehensive searches:
+1. "{{ token_name }} {{ token_symbol }} exchange listings where to buy"
+2. "{{ token_symbol }} trading pairs Binance Coinbase Kraken"
+3. "{{ token_name }} DEX Uniswap PancakeSwap liquidity pools"
+4. "{{ token_symbol }} trading volume distribution exchanges"
+5. "{{ token_name }} futures derivatives trading perpetuals"
+6. "{{ token_symbol }} CoinGecko markets exchanges list"
+
+## Data Sources to Check
+
+- CoinGecko Markets section
+- CoinMarketCap Markets tab
+- Exchange websites and APIs
+- DEX aggregators (1inch, DEXTools)
+- Derivatives platforms (Binance Futures, Bybit, dYdX)
+
+## Data Quality Requirements
+
+- List ALL significant exchanges (both CEX and DEX)
+- Include volume data for each venue
+- Identify primary trading pairs
+- Calculate realistic volume distributions
+- Note if derivatives are available
+- Use recent data (within last 24-48 hours)
+
+Remember: Comprehensive coverage is key - find ALL venues where this token trades.
